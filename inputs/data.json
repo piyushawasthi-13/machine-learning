@@ -1,0 +1,33 @@
+[{
+        "id": 1,
+        "name": "Piyush",
+        "age": 25,
+        "marks": 85,
+        "city": "Gurgaon",
+        "date": "2024-01-01"
+    },
+    {
+        "id": 2,
+        "name": "Rahul",
+        "age": 26,
+        "marks": 90,
+        "city": "Delhi",
+        "date": "2024-02-01"
+    },
+    {
+        "id": 3,
+        "name": "Samarth",
+        "age": 24,
+        "marks": null,
+        "city": "Noida",
+        "date": "2024-03-01"
+    },
+    {
+        "id": 4,
+        "name": "Vishal",
+        "age": 27,
+        "marks": 88,
+        "city": "Mumbai",
+        "date": "2024-04-01"
+    }
+]
